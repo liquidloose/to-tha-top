@@ -57,8 +57,3 @@ function rlussier_to_tha_top_block_init() {
 	}
 }
 add_action( 'init', 'rlussier_to_tha_top_block_init' );
-
-function rlussier_to_tha_top_preload_assets() {
-    echo '<link rel="preload" href="' . esc_url(plugins_url('/assets/img/grid_background.jpeg', __FILE__)) . '" as="image">';
-}
-add_action('wp_head', 'rlussier_to_tha_top_preload_assets');
