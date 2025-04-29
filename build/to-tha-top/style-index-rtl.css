@@ -7,6 +7,11 @@
  *
  * Replace them with your own styles or remove the file completely.
  */
+:root {
+  --rlussier-to-tha-top-height: 80px;
+  --rlussier-to-tha-top-width: 80px;
+}
+
 @keyframes spin {
   0% {
     transform: rotate(0deg);
@@ -16,8 +21,8 @@
   }
 }
 .wp-block-rlussier-to-tha-top {
-  height: 100px;
-  width: 100px;
+  height: var(--rlussier-to-tha-top-height);
+  width: var(--rlussier-to-tha-top-width);
   position: fixed;
   left: 2%;
   bottom: 5%;

@@ -37,7 +37,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
   // Show/hide button based on scroll position
   window.addEventListener('scroll', function () {
-    console.log('Scroll position:', window.pageYOffset); // Add debugging
     if (window.pageYOffset > 300) {
       toTopContainer.classList.remove('hidden');
       toTopContainer.classList.add('visible');

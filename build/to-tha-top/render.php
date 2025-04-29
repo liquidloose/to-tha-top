@@ -12,7 +12,11 @@ $wrapper_attributes = get_block_wrapper_attributes();
 		<div class="rlussier-to-tha-top-icon-background">
 		</div>
 		<div class="rlussier-to-tha-top-icon"><img decoding="async"
-				src="<?php echo esc_url(plugins_url('/assets/svg/minimal_arrow.svg', __FILE__)); ?>"
+				src="<?php echo esc_url(WP_PLUGIN_URL . '/to-tha-top/assets/grid_squares_80px.jpeg'); ?>"
+				alt="">
+		</div>
+		<div class="rlussier-to-tha-top-icon"><img decoding="async"
+				src="<?php echo esc_url(WP_PLUGIN_URL . '/to-tha-top/assets/rlussier_up_arrow.svg'); ?>"
 				alt="">
 		</div>
 	</div>
