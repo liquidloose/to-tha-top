@@ -32,19 +32,14 @@ document.addEventListener('DOMContentLoaded', function () {
     return;
   }
 
-  // Don't add hidden class here since it's already in the HTML
-  // toTopContainer.classList.add('hidden');
-
   // Show/hide button based on scroll position
   window.addEventListener('scroll', function () {
-    if (window.pageYOffset > 300) {
+    if (window.scrollY > 300) {
       toTopContainer.classList.remove('hidden');
       toTopContainer.classList.add('visible');
-      console.log('Should be visible now'); // Add debugging
     } else {
       toTopContainer.classList.remove('visible');
       toTopContainer.classList.add('hidden');
-      console.log('Should be hidden now'); // Add debugging
     }
   });
 
