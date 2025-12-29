@@ -8,6 +8,8 @@
  :root {
   --rlussier-to-tha-top-height: 80px;
   --rlussier-to-tha-top-width: 80px;
+  --rlussier-to-tha-top-background-color: #0A3A42;
+  --rlussier-to-tha-top-arrow-hover-color: #A8E4E8;
  }
 
 @keyframes spin {
@@ -82,6 +84,8 @@
 
     &:hover {
       cursor: pointer;
+      background-color: var(--rlussier-to-tha-top-background-hover-color);
+      filter: invert(1);
   }
 }
 
@@ -114,5 +118,24 @@
     display: block;
     max-width: 100%;
     object-fit: cover;
+  }
+
+  .rlussier-to-tha-top-icon .arrow-icon {
+    width: 90%;
+    height: 90%;
+    background-color: var(--rlussier-to-tha-top-background-color);
+    mask-image: url('../../assets/rlussier_up_arrow.svg');
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    -webkit-mask-image: url('../../assets/rlussier_up_arrow.svg');
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    transition: background-color 0.3s ease;
+  }
+
+  .rlussier-to-tha-top-div:hover .arrow-icon {
+    background-color: var(--rlussier-to-tha-top-arrow-hover-color);
   }
 }
