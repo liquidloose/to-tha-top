@@ -11,9 +11,7 @@ $wrapper_attributes = get_block_wrapper_attributes();
 		<!-- Replace swirl with grid_background.jpeg -->
 		<div class="rlussier-to-tha-top-icon-background">
 		</div>
-		<div class="rlussier-to-tha-top-icon"><img decoding="async"
-				src="<?php echo esc_url(WP_PLUGIN_URL . '/to-tha-top/assets/grid_squares_80px.jpeg'); ?>"
-				alt="">
+		<div class="rlussier-to-tha-top-icon">
 		</div>
 		<div class="rlussier-to-tha-top-icon"><img decoding="async"
 				src="<?php echo esc_url(WP_PLUGIN_URL . '/to-tha-top/assets/rlussier_up_arrow.svg'); ?>"

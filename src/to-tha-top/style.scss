@@ -19,16 +19,20 @@
   }
 }
 
-/* Create a separate animation that handles both the appearing and spinning */
+/* Create a separate animation that handles both the appearing and spinning with bounce */
 @keyframes appearWithSpin {
   0% {
-  opacity: 0;
-    transform: rotate(0deg);
+    opacity: 0;
+    transform: rotate(0deg) scale(0.3);
     visibility: visible;
+  }
+  70% {
+    opacity: 1;
+    transform: rotate(300deg) scale(1.2);
   }
   100% {
     opacity: 1;
-    transform: rotate(360deg); /* Two full rotations often work better than one */
+    transform: rotate(360deg) scale(1);
     visibility: visible;
   }
 }
@@ -63,7 +67,7 @@
     opacity: 1;
     visibility: visible;
     pointer-events: auto;
-    animation: appearWithSpin 1s ease-out forwards;
+    animation: appearWithSpin 0.4s ease-out forwards;
     /* Prevent other transformations from interfering */
     will-change: transform, opacity;
   }
